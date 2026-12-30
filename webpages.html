@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f9ff" />
+    <title>Web Page Designs | Sandeepa Senavirathna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/webpages.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="index.html"
+          ><span class="mark">S</span
+          ><span>Sandeepa <span class="gradient">Senavirathna</span></span></a
+        >
+        <nav class="links">
+          <a href="index.html">Home</a
+          ><a class="active" href="webpages.html">Web Designs</a
+          ><a href="index.html#projects">Projects</a
+          ><a href="index.html#contact">Contact</a>
+        </nav>
+        <a class="pill" href="index.html#contact">Let's Connect ↗</a>
+      </div>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <span class="eyebrow">Selected web design work</span>
+        <h1>Websites I've <span class="gradient">designed.</span></h1>
+        <p>
+          A closer look at my website design practice — from a fashion
+          e-commerce experience to a creative, image-led slider page. Open each
+          live demo to explore the original project.
+        </p>
+        <div class="count"><b>02</b> projects currently showcased</div>
+      </section>
+      <div class="wrap">
+        <div class="toolbar">
+          <small>Website projects · Live previews</small>
+          <div class="filters">
+            <button class="filter active" data-filter="all">All projects</button
+            ><button class="filter" data-filter="ecommerce">E-commerce</button
+            ><button class="filter" data-filter="creative">
+              Creative pages
+            </button>
+          </div>
+        </div>
+        <section class="grid">
+          <article class="card reveal" data-category="ecommerce">
+            <div class="preview">
+              <span class="preview-label">LIVE WEBSITE PREVIEW</span
+              ><iframe
+                src="https://smaduwantha.github.io/Simple_Fashion/"
+                title="Fashion website preview"
+                loading="lazy"
+              ></iframe
+              ><a
+                class="preview-action"
+                href="https://smaduwantha.github.io/Simple_Fashion/"
+                target="_blank"
+                rel="noopener"
+                >Open preview ↗</a
+              >
+            </div>
+            <div class="body">
+              <div class="topline">
+                <span class="number">PROJECT 01</span
+                ><span class="type">E-COMMERCE WEBSITE</span>
+              </div>
+              <h2>Simple Fashion – Online Store</h2>
+              <p>
+                A fashion e-commerce website concept featuring storefront
+                navigation, product collections, featured items, new arrivals,
+                promotional sections, and a newsletter area.
+              </p>
+              <div class="tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="actions">
+                <a
+                  class="btn"
+                  href="https://smaduwantha.github.io/Simple_Fashion/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo ↗</a
+                ><button class="btn outline details" data-project="fashion">
+                  View Project
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-category="creative">
+            <div class="preview">
+              <span class="preview-label">LIVE WEBSITE PREVIEW</span
+              ><iframe
+                src="https://smaduwantha.github.io/Simple_web_page/"
+                title="Creative slider website preview"
+                loading="lazy"
+              ></iframe
+              ><a
+                class="preview-action"
+                href="https://smaduwantha.github.io/Simple_web_page/"
+                target="_blank"
+                rel="noopener"
+                >Open preview ↗</a
+              >
+            </div>
+            <div class="body">
+              <div class="topline">
+                <span class="number">PROJECT 02</span
+                ><span class="type">CREATIVE LANDING PAGE</span>
+              </div>
+              <h2>Creative Animal Slider Page</h2>
+              <p>
+                An image-led landing page built around a full-screen design
+                slider, large visual panels, short descriptions, and prominent
+                See More / Subscribe actions.
+              </p>
+              <div class="tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="actions">
+                <a
+                  class="btn"
+                  href="https://smaduwantha.github.io/Simple_web_page/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo ↗</a
+                ><button class="btn outline details" data-project="slider">
+                  View Project
+                </button>
+              </div>
+            </div>
+          </article>
+        </section>
+        <div class="note reveal">
+          <strong>Portfolio note:</strong> You
+          supplied each URL twice, so I have listed the two unique projects once
+          each. Technology labels reflect the HTML, CSS and JavaScript files
+          visible in the public repositories. Embedded previews appear where the
+          browser allows them; use Live Demo if a site blocks embedding.
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <span>© <span id="year"></span> Sandeepa Senavirathna</span
+        ><span>Web Design · Creativity · Technology</span>
+      </div>
+    </footer>
+    <div
+      class="modal"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="dialog">
+        <button class="close" id="close" aria-label="Close">×</button>
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+        <div class="actions">
+          <a class="btn" id="modalLink" href="#" target="_blank" rel="noopener"
+            >Open Live Demo ↗</a
+          >
+        </div>
+      </div>
+    </div>
+    <script src="js/webpages.js"></script>
+  </body>
+</html>
